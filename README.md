@@ -1,16 +1,45 @@
-## Hi there 👋
+# 👋 Hi, I'm Mason AI
 
-<!--
-**masontecai-del/masontecai-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Founder
+Mason Technology Ltd.
 
-Here are some ideas to get you started:
+## 💡 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build AI-powered applications for:
+
+- 🤖 AI Automation
+- 📺 YouTube AI
+- 🌐 Web Development
+- 📱 Mobile Apps
+- 🧠 Educational AI
+- 💰 Tax AI
+- 🏥 Doctor AI
+
+---
+
+## 🔨 Current Projects
+
+### Mason AI Platform
+
+An intelligent AI ecosystem for business and education.
+
+---
+
+## 🌍 Location
+
+Bangladesh
+
+---
+
+## 📫 Contact
+
+GitHub:
+https://github.com/masontecai-del
+
+---
+
+## ⭐ Vision
+
+Build with AI.
+Learn with AI.
+Grow with AI.
